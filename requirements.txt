@@ -1,0 +1,4 @@
+streamlit
+edge-tts
+requests
+pillow>=10.1
